@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "image_url": "/images/Burger_King_2020.svg.png",
+        "title": "Burger King"
+    },
+    {
+        "id": 2,
+        "image_url": "/images/Primark_Stores_Logo.svg.png",
+        "title": "Primark"
+    }
+]
