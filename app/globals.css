@@ -11,6 +11,8 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-housr-green-dark: #004226;
+  --color-housr-green-light: #31583c;
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }

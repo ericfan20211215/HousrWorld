@@ -25,9 +25,9 @@ export default function AboutPage() {
   return (
     <div className="about-page">
       <section className="intro-section">
-        <h1>About WorldHousr</h1>
+        <h1>About Housr wrlds</h1>
         <p>
-          <strong>WorldHousr</strong> is a technology-first housing finance
+          <strong>Housr wrlds</strong> is a technology-first housing finance
           platform built to connect data, location, and affordability into one
           intelligent ecosystem. We integrate financial analytics, geospatial
           intelligence, and dynamic credit systems to help users manage rent,
@@ -88,8 +88,8 @@ export default function AboutPage() {
 
       <footer className="about-footer">
         <p>
-          © 2025 WorldHousr Technologies. Built by a team of engineers dedicated
-          to redefining the economics of housing.
+          © 2025 Housr wrlds Technologies. Built by a team of engineers
+          dedicated to redefining the economics of housing.
         </p>
       </footer>
     </div>

@@ -44,7 +44,7 @@ export default function ProfilePage() {
     );
 
   return (
-    <div className="profile-page">
+    <div className="profile-page pt-20">
       <h1>Profile Dashboard</h1>
 
       <div className="profile-header">

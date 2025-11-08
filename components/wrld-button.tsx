@@ -11,7 +11,7 @@ export default function WrldButton({
 }: WrldButtonProps) {
   return (
     <button
-      className={`bg-green-950 rounded-full text-white text-xl font-bold cursor-pointer ${className}`}
+      className={`bg-housr-green-dark rounded-full text-white cursor-pointer ${className}`}
       onClick={onClick}
     >
       {text}
