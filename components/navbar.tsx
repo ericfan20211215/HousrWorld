@@ -42,9 +42,14 @@ export const navItems: NavItem[] = [
     text: "Pay Rent",
   },
   {
+    href: "/about",
+    text: "About",
+  },
+  {
     href: "/profile",
     text: "Profile",
   },
+
   {
     href: "/",
     text: "Logout",
