@@ -1,23 +1,24 @@
-"use client";
-
+import FilterButtonList from "@/components/filter-button-list";
 import SearchBar from "@/components/search-bar";
-import WrldTile from "@/components/wrld-tile";
-import test_tiles from "@/lib/data/test-tiles.json";
-import { WrldItem } from "@/lib/definitions";
-import { useEffect, useState } from "react";
+import TileGrid from "@/components/tile-grid";
+import { Suspense } from "react";
 
-export default function DashboardPage() {
-  const [wrlds, setWrlds] = useState<WrldItem[]>([]);
-
-  useEffect(() => {
-    setWrlds(test_tiles);
-  }, []);
+export default async function DashboardPage(props: {
+  searchParams?: Promise<{
+    query?: string;
+    page?: string;
+  }>;
+}) {
+  const searchParams = await props.searchParams;
+  const query = searchParams?.query || "";
+  const currentPage = Number(searchParams?.page) || 1;
   return (
     <>
       <div className="min-h-screen w-full flex flex-col justify-center items-center bg-black pt-20">
         {/* Search bar and filter buttons*/}
         <div className="w-xl mb-6">
           <SearchBar />
+          <FilterButtonList className="pt-4" />
         </div>
         <p className="text-white text-2xl font-bold mb-20">
           Welcome to housr worlds
@@ -26,11 +27,9 @@ export default function DashboardPage() {
         {/* Deals tiles list populated from database (switch between food/clothing?)*/}
 
         {/* map partners json to tile components*/}
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8 justify-center">
-          {wrlds.map((item) => (
-            <WrldTile key={item.id} item={item} />
-          ))}
-        </div>
+        <Suspense key={query + currentPage}>
+          <TileGrid query={query} currentPage={currentPage} />
+        </Suspense>
 
         {/*Footer with sponsorships and links*/}
       </div>
