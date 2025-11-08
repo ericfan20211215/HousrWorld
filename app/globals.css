@@ -1,4 +1,7 @@
+
 @import "tailwindcss";
+
+@tailwind utilities;
 
 :root {
   --background: #ffffff;
@@ -23,4 +26,85 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+
+@layer components {
+  .profile-page {
+    @apply min-h-screen w-screen p-[40px_60px] md:p-5 bg-[#0b0e13] text-[#e3e6eb] box-border;
+  }
+
+  .profile-page h1 {
+    @apply text-[#00d084] mb-[35px] font-semibold tracking-[0.4px] text-2xl;
+  }
+
+  .profile-header {
+    @apply flex flex-wrap items-center justify-start bg-[#161a20] rounded-[14px]
+           p-8 shadow-[0_4px_14px_rgba(0,0,0,0.45)] mb-[35px] border border-[#1e2229];
+  }
+
+  .profile-avatar {
+    @apply mr-[35px] mb-0 md:mb-4;
+  }
+
+  .profile-avatar img {
+    @apply w-[140px] h-[140px] rounded-full object-cover border-[3px] border-[#00d084]
+           shadow-[0_0_14px_rgba(0,208,132,0.35)];
+  }
+
+  .profile-identity {
+    @apply flex-1 min-w-[280px];
+  }
+
+  .profile-identity h2 {
+    @apply text-white text-[1.8rem] font-semibold m-0;
+  }
+
+  .profile-identity p {
+    @apply my-2 text-[#b8bec8] text-base font-normal;
+  }
+
+  .profile-details {
+    @apply bg-[#161a20] rounded-[14px] p-[30px] shadow-[0_3px_12px_rgba(0,0,0,0.5)]
+           mb-[30px] border border-[#1e2229] w-full;
+  }
+
+  .profile-details h3 {
+    @apply text-[#00d084] mb-[15px] border-l-[4px] border-[#00d084] pl-[12px]
+           text-[1.2rem] font-medium;
+  }
+
+  .info-grid {
+    @apply grid gap-x-10 gap-y-4 mb-[30px];
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+
+  .info-grid p {
+    @apply bg-[#0e1014] p-[12px_16px] rounded-[10px] border-l-[3px] border-[#00d084]
+           text-[#c8cfd9] text-base shadow-[0_2px_5px_rgba(0,0,0,0.4)]
+           transition ease-in-out duration-200 hover:bg-[#141921] hover:-translate-y-[2px];
+  }
+
+  .info-grid strong {
+    @apply text-white;
+  }
+
+  .profile-actions {
+    @apply flex gap-5 mt-[15px];
+  }
+
+  .profile-actions button {
+    @apply bg-[#00d084] text-[#0b0e13] rounded-lg py-3 px-6 font-semibold text-base
+           shadow-[0_2px_8px_rgba(0,208,132,0.4)] transition-all duration-200
+           hover:bg-[#00b06d] hover:-translate-y-[2px]
+           hover:shadow-[0_4px_12px_rgba(0,208,132,0.6)];
+  }
+
+  .profile-page .loading {
+    @apply text-[#b9c0cc] italic;
+  }
+
+  .profile-page .error {
+    @apply text-[#ff5c5c] font-semibold;
+  }
 }

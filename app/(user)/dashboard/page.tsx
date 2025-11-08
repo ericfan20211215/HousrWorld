@@ -19,8 +19,7 @@ export default function DashboardPage() {
       {/* Your credits information*/}
       {/* Deals tiles list populated from database (switch between food/clothing?)*/}
 
-      {/*json to array*/}
-      {/* map array to components*/}
+      {/* map partners json to tile components*/}
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8 justify-center">
         {wrlds.map((item) => (
           <WrldTile key={item.id} item={item} />

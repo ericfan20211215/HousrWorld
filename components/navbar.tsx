@@ -38,8 +38,8 @@ export const navItems: NavItem[] = [
     text: "Map",
   },
   {
-    href: "/about",
-    text: "About",
+    href: "/pay-rent",
+    text: "Pay Rent",
   },
   {
     href: "/profile",
