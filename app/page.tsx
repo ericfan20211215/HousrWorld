@@ -15,7 +15,7 @@ export default function Home() {
       {/*todo: switch background colour to housr green (tm)*/}
       <main className="flex min-h-screen w-full max-w-3xl flex-col items-center pt-32 px-32 bg-green-900 dark:bg-black">
         <div className="justify-baseline w-full">
-          <h1 className="text-6xl font-bold text-white">housr wourlds</h1>
+          <h1 className="text-6xl font-bold text-white">housr wrlds</h1>
           <h2 className="text-2xl pt-20 text-white">
             Make your rent pay for you
           </h2>
