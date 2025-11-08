@@ -31,11 +31,7 @@ function NavbarButton({ href, text }: NavItem) {
 export const navItems: NavItem[] = [
   {
     href: "/dashboard",
-    text: "Dashboard",
-  },
-  {
-    href: "/map",
-    text: "Map",
+    text: "Browse",
   },
   {
     href: "/pay-rent",
@@ -52,6 +48,6 @@ export const navItems: NavItem[] = [
 
   {
     href: "/",
-    text: "Logout",
+    text: "Log out",
   },
 ];

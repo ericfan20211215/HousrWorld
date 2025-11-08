@@ -23,7 +23,7 @@ export default function WrldTile({ item }: WrldTileProps) {
       </div>
 
       {/*Text info on the bottom */}
-      <div className="absolute inset-0 justify-end px-4 py-2 flex flex-col gap-2 text-white bg-linear-to-b from-transparent to-black/70">
+      <div className="absolute inset-0 justify-end px-4 py-2 flex flex-col gap-2 text-white bg-linear-to-b from-transparent to-black/90">
         <p className="text-xl">{item.title}</p>
         {/*todo: add redeem logic*/}
         <WrldButton text="Redeem" className="px-4 py-2 w-30" />
