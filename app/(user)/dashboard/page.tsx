@@ -16,20 +16,22 @@ export default async function DashboardPage(props: {
     <>
       <div className="min-h-screen w-full flex flex-col justify-center items-center bg-black pt-20">
         {/* Search bar and filter buttons*/}
-        <div className="w-xl mb-6">
+        <div className="w-xl mb-20">
           <SearchBar />
           <FilterButtonList className="pt-4" />
         </div>
-        <p className="text-white text-2xl font-bold mb-20">
-          Welcome to housr worlds
-        </p>
         {/* Your credits information*/}
         {/* Deals tiles list populated from database (switch between food/clothing?)*/}
 
         {/* map partners json to tile components*/}
-        <Suspense key={query + currentPage}>
-          <TileGrid query={query} currentPage={currentPage} />
-        </Suspense>
+        <div>
+          <p className="text-white text-2xl font-bold mb-6">
+            Spend your credits in Manchester
+          </p>
+          <Suspense key={query + currentPage}>
+            <TileGrid query={query} currentPage={currentPage} />
+          </Suspense>
+        </div>
 
         {/*Footer with sponsorships and links*/}
       </div>

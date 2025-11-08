@@ -15,4 +15,4 @@ export default function FilterButtonList({ className }: FilterButtonListProps) {
 }
 
 //todo: if needed, create a separate type
-export const filterButtons: string[] = ["Food", "Gym"];
+export const filterButtons: string[] = ["Food", "Lifestyle", "Experiences"];
